@@ -4,16 +4,16 @@ main:
     url: "/#about-me"
 
   - title: "Research"
-    url: "/#Research Interests"
+    url: "/#research"
 
   - title: "Publications"
-    url: "/#-Publications"
+    url: "/#publications"
 
   - title: "Honors"
-    url: "/#-Selected Awards & Honors"
+    url: "/#honors"
 
   - title: "Projects"
-    url: "/#-Projects"
+    url: "/#projects"
 
   - title: "Correspondence"
-    url: "/#-Correspondence"
+    url: "/#correspondence"

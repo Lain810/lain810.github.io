@@ -6,13 +6,18 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Li Lan (李岚)"
-description              : "Focusing on Machine Learning and Data Mining. "
+title                    : "Lan Li (李岚)"
+description              : "Continual learning, pre-trained models, and content safety."
 repository               : "Lain810/lain810.github.io"
+url                      : "https://academic.lilan.site"
+baseurl                  : ""
+google_scholar_stats_enabled : false
 google_scholar_stats_use_cdn : false
 
 # google analytics
 google_analytics_id      :  G-Y5T87NYKZ6 # get google_analytics_id from https://analytics.google.com/analytics/
+baidu_analytics_id       : "e00cf23171d057a680184489c2298436"
+la_analytics_id          : "3OPHyiVEu3moRGEP"
 
 # SEO Related
 google_site_verification :  jsDFNATVpNA6lP4goYXl_1V5pPlfVNIVYvnd84aedeU # get google_site_verification from https://search.google.com/search-console/about
@@ -21,16 +26,16 @@ baidu_site_verification  :  codeva-5TRrhCpFjo # get baidu_site_verification from
 
 # Site Author
 author:
-  name             : "Li Lan (李岚)"
-  avatar           : "images/lilan.png"
+  name             : "Lan Li (李岚)"
+  avatar           : "images/lan-li.jpg"
   bio              : "Senior Algorithm Engineer, Ant Group"
-  location         : "杭州市西湖区西溪路569号蚂蚁A空间"
-  employer         : "Big Security-Machine Intelligence Team, Ant Group"
+  location         : "Ant S Space, Shanghai, China"
+  employer         : "Machine Intelligence Team, CRO, Ant Group"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=D2vVpPUAAAAJ&hl"
-  email            : "lil[AT]lamda.nju.edu.cn"
+  email            : "lil@lamda.nju.edu.cn"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              :  academic.lilan.site/
+  uri              : "https://academic.lilan.site/"
   bitbucket        :
   codepen          :
   dribbble         :
@@ -65,6 +70,7 @@ include:
   - _pages
   - files
 exclude:
+  - _pages/includes
   - docs
   - google_scholar_crawler
   - "*.sublime-project"
@@ -91,9 +97,6 @@ exclude:
   - package.json
   - tmp
   - vendor
-keep_files:
-  - .git
-  - .svn
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 

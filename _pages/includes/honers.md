@@ -1,12 +1,15 @@
-## 🎖️ Selected Awards & Honors
+# <i class="fas fa-award section-icon" aria-hidden="true"></i> Selected Awards & Honors {#honors}
 
-* **2024:** China Mobile Corporate Scholarship
-* **2023:** HUAWEI Fellowship for Outstanding Contribution
+* **2026:** Outstanding Graduate, Nanjing University
+* **2025:** Outstanding Graduate Research Innovation Project Award, Nanjing University
+* **2024:** Outstanding Graduate Student Leader, Nanjing University
+* **2024:** China Mobile Scholarship (移动之光·数智创新奖学金)
+* **2023:** Outstanding Student Award, Huawei–Nanjing University Joint Lab
 * **2023:** Bank of Jiangsu Scholarship
-* **2022, 2023:** Excellent Graduate Student from Nanjing University
+* **2022, 2023:** Outstanding Graduate Student, Nanjing University
 * **2019:** Fuyou Scholarship
-* **2019:** Outstanding Graduate of Sichuan Province
-* **2019:** Outstanding Graduate of UESTC
-* **2018:** Outstanding Winner in MCM/ICM (MCM/ICM is Mathematical Contest in Modeling/Interdisciplinary Contest in Modeling)
-* **2018:** Wu-Liang-Ye Scholarship (Enterprise Scholarship)
-* **2017:** National Undergraduate Scholarship
+* **2019:** Outstanding Graduate, Sichuan Province
+* **2019:** Outstanding Graduate, UESTC
+* **2018:** Outstanding Winner, Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling (MCM/ICM)
+* **2018:** Wuliangye Scholarship
+* **2017:** National Scholarship (Undergraduate)

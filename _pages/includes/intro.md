@@ -1,16 +1,7 @@
-I received my B.Sc. degree from **[UESTC](https://en.uestc.edu.cn/) (University of Electronic Science and Technology of China)** in June 2019. In the same year, I was admitted to study for an M.Sc. degree at **[Nanjing University](https://www.nju.edu.cn/)** without an entrance examination. I received my M.Sc. degree from the **[School of Artificial Intelligence](https://ai.nju.edu.cn/)**, **[Nanjing University](https://www.nju.edu.cn/)**, in June 2022. I subsequently completed my Ph.D. degree in the **[School of Artificial Intelligence](https://ai.nju.edu.cn/)** at [Nanjing University](https://www.nju.edu.cn/), as a member of the **[LAMDA Group](https://www.lamda.nju.edu.cn/)** led by Prof. **[Zhi-Hua Zhou](https://cs.nju.edu.cn/zhouzh/)(周志华)**, under the supervision of Prof. **[De-Chuan Zhan](http://www.lamda.nju.edu.cn/zhandc)(詹德川)** and Prof. **[Han-Jia Ye](http://www.lamda.nju.edu.cn/yehj)(叶翰嘉)**.
+I am a Senior Algorithm Engineer in the Machine Intelligence Team (机器智能) within the CRO organization at **[Ant Group (蚂蚁集团)](https://www.antgroup.com/en)**, which I joined as an **Ant Star**. My current work focuses on large language models for content safety. I am also an enterprise postdoctoral researcher jointly hosted by the **[College of Computer Science and Technology](https://cst.zju.edu.cn/), [Zhejiang University](https://www.zju.edu.cn/)**, and Ant Group.
 
-I am currently a Senior Algorithm Engineer in the Big Security-Machine Intelligence Team（大安全-机器智能） at **Ant Group（蚂蚁集团）**, joining as an **Ant Star**. My work focuses on research related to large language models for content safety. I am also an enterprise postdoctoral researcher jointly hosted by the **[College of Computer Science and Technology](https://cst.zju.edu.cn/), [Zhejiang University](https://www.zju.edu.cn/)**, and Ant Group.
+I received my Ph.D. from the **[School of Artificial Intelligence](https://ai.nju.edu.cn/), [Nanjing University](https://www.nju.edu.cn/)** in June 2026. I conducted my doctoral research in the **[LAMDA Group](https://www.lamda.nju.edu.cn/)** led by Prof. **[Zhi-Hua Zhou](https://cs.nju.edu.cn/zhouzh/) (周志华)**, under the supervision of Prof. **[De-Chuan Zhan](https://www.lamda.nju.edu.cn/zhandc/) (詹德川)** and Prof. **[Han-Jia Ye](https://www.lamda.nju.edu.cn/yehj/) (叶翰嘉)**. Previously, I received my B.Sc. from **[UESTC](https://en.uestc.edu.cn/)** in June 2019 and was admitted to the master's program at Nanjing University through recommendation without an entrance examination, receiving my M.Sc. in June 2022.
 
-# 🔬 Research Interests
+# <i class="fas fa-flask section-icon" aria-hidden="true"></i> Research Interests {#research}
 
-My research mainly focuses on machine learning, especially large language models for content safety and:
-
-## Class-imbalanced Learning
-Class-imbalanced learning addresses the challenge of datasets with imbalanced class distributions, where one or more classes have significantly fewer instances compared to others.
-
-## Semi-supervised Learning
-Semi-supervised learning utilizes labeled data to ground predictions and unlabeled data to learn the larger data distribution, achieving strong results with fractions of labeled data.
-
-## Federated Learning
-Federated learning is a decentralized approach that enables training machine learning models on distributed data sources while keeping the data local and preserving privacy.
+My research focuses on how machine learning models adapt and generalize in real-world, dynamic environments, spanning **continual learning, class-imbalanced learning, semi-supervised learning, and federated learning with heterogeneous data**. I am particularly interested in using knowledge from pre-trained models to improve learning under distribution shifts, minority-class scarcity, and limited supervision, while balancing the retention of existing knowledge with the acquisition of new knowledge. My recent work focuses on large language models and multimodal models for content safety.

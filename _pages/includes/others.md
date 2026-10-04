@@ -1,19 +1,28 @@
-# 💻 Projects
+# <i class="fas fa-laptop-code section-icon" aria-hidden="true"></i> Projects {#projects}
 
-* **Distributed Model Reuse Technology under Non-IID Data Distribution (Phase II)** (2019-2022, HUAWEI-NJU Joint Lab)
-* **Distributed Model Reuse Technology under Non-IID Data Distribution (Phase I)** (2019-2021, HUAWEI-NJU Joint Lab)
-* **Major Project of 'New Generation Artificial Intelligence' by STI 2030** -- Key Technologies and Applications of Intelligent Physician Assistant (2020-2023)
-* **Jiangsu Provincial Graduate Research Innovation Program** (2024-2025) [[Link](https://jyt.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=c693388866734bc9a563a5dcdb864ba8.pdf)]
+* **Jiangsu Provincial Graduate Research Innovation Program: Incremental Learning in Open and Dynamic Environments** (2024–2025). Studied domain-incremental learning and CLIP-based class-incremental learning, with first-author papers at ICML 2025 and AAAI 2026. Received the Outstanding Graduate Research Innovation Project Award at Nanjing University. [Project listing](https://jyt.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=c693388866734bc9a563a5dcdb864ba8.pdf)
+* **Multimodal Models for Periodontal Disease Diagnosis** (2024–2025; Nanjing Stomatological Hospital). Worked on multimodal model fine-tuning to jointly understand intraoral images and clinical information and generate periodontal diagnostic reports.
+* **STI 2030 — Machine Learning Theory and Methods for Streaming Data** (2023–2026). Participated in research on streaming data and dynamic environments. My work included the development and maintenance of [StreamLearn](https://gitee.com/lamda-nju/stream-learn), an open-source platform for implementing and evaluating stream learning algorithms.
+* **STI 2030 — Key Technologies and Applications of Intelligent Physician Assistants** (2021–2023; collaborators included West China Hospital). Worked on algorithm research and system development for microbial culture plate recognition, addressing class imbalance, annotation noise, and cross-domain generalization in medical testing scenarios.
+* **Distributed Model Reuse under Non-IID Data Distributions** (2019–2022; Huawei–NJU Joint Lab, Phases I & II). Studied distributed learning and model reuse under heterogeneous data distributions, developing model-output alignment methods for aggregation and generalization. Related work appeared in *Machine Learning*.
 
-# 🧑‍🏫 Teaching Assistant
+# <i class="fas fa-briefcase section-icon" aria-hidden="true"></i> Industry Experience
 
-* **Spring 2024:** Advanced Machine Learning (for undergraduates and graduates; Prof. De-Chuan Zhan) [[Link](https://www.lamda.nju.edu.cn/aml24/)]
-* **Spring 2024:** Intelligent System Design and Application (for graduates; Prof. De-Chuan Zhan)
-* **Fall 2022:** Advanced Machine Learning (for undergraduates and graduates; Prof. De-Chuan Zhan) [[Link](https://www.lamda.nju.edu.cn/aml22/)]
-* **Fall 2020:** Advanced Machine Learning (for undergraduates and graduates; Prof. De-Chuan Zhan) [[Link](https://www.lamda.nju.edu.cn/aml20/)]
+**Alibaba — Large Model Algorithm Intern (2025–2026).** Participated in the development of OVIS-U1 multimodal models, working on image editing, training framework migration, training efficiency optimization, and MoE architecture exploration.
 
-# 📬 Correspondence
+# <i class="fas fa-user-check section-icon" aria-hidden="true"></i> Academic Service
 
-* **Email:** lil [at] lamda.nju.edu.cn, mrlilan [at] foxmail.com
-* **Office:** 杭州市西湖区西溪路569号蚂蚁A空间
-* **Address:** Lan Li, 杭州市西湖区西溪路569号蚂蚁A空间
+* **Conference PC member / reviewer:** ICML, NeurIPS, ICLR, CVPR, ICCV, AAAI.
+* **Journal reviewer:** IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), SCIENTIA SINICA Informationis, Chinese Journal of Electronics, Pattern Recognition.
+
+# <i class="fas fa-chalkboard-teacher section-icon" aria-hidden="true"></i> Teaching Assistant
+
+* **Spring 2024:** Advanced Machine Learning (undergraduate and graduate course; Prof. De-Chuan Zhan). [Course](https://www.lamda.nju.edu.cn/aml24/)
+* **Spring 2024:** Intelligent System Design and Application (graduate course; Prof. De-Chuan Zhan).
+* **Fall 2022:** Advanced Machine Learning (undergraduate and graduate course; Prof. De-Chuan Zhan). [Course](https://www.lamda.nju.edu.cn/aml22/)
+* **Fall 2020:** Advanced Machine Learning (undergraduate and graduate course; Prof. De-Chuan Zhan). [Course](https://www.lamda.nju.edu.cn/aml20/)
+
+# <i class="fas fa-envelope section-icon" aria-hidden="true"></i> Correspondence {#correspondence}
+
+* **Email:** [lil@lamda.nju.edu.cn](mailto:lil@lamda.nju.edu.cn), [mrlilan@foxmail.com](mailto:mrlilan@foxmail.com)
+* **Office:** Ant S Space, Alipay Building, 447 Nanquan North Road, Pudong New Area, Shanghai, China

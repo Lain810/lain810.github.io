@@ -36,7 +36,7 @@ Some examples:
 1. Configure the google scholar citation crawler:
     1. Find your google scholar ID in the url of your google scholar page (e.g., https://scholar.google.com/citations?user=SCHOLAR_ID), where `SCHOLAR_ID` is your google scholar ID.
     1. Set GOOGLE_SCHOLAR_ID variable to your google scholar ID in `Settings -> Secrets -> Actions -> New repository secret` of the REPO website with `name=GOOGLE_SCHOLAR_ID` and `value=SCHOLAR_ID`.
-    1. Click the `Action` of the REPO website and enable the workflows by clicking *"I understand my workflows, go ahead and enable them"*. This github action will generate google scholar citation stats data `gs_data.json` in `google-scholar-stats` branch of your REPO. When you update your main branch, this action will be triggered. This action will also be trigger 08:00 UTC everyday.
+    1. Optional: when displaying citation counters, enable `google_scholar_stats_enabled` and manually run **Actions → Get Citation Data → Run workflow**. This publishes `gs_data.json` to the `google-scholar-stats` branch. Automatic scheduling is disabled for this site because no citation counters are currently displayed.
 1. Generate favicon using [favicon-generator](https://redketchup.io/favicon-generator) and download all generated files to `REPO/images`.
 1. Modify the configuration of your homepage `_config.yml`:
     1. `title`: the title of your homepage
@@ -64,6 +64,14 @@ Some examples:
 1. Open http://127.0.0.1:4000 in your browser.
 1. If you change the source code of the website, the livereload server will automatically refresh.
 1. When you finish the modification of your homepage, `commit` your changings and `push` to your remote REPO using `git` command.
+
+## Site configuration notes
+
+- The canonical URL is `https://academic.lilan.site`; `CNAME` retains this custom domain.
+- Navigation uses explicit section IDs, independent of heading text and emoji.
+- `_pages/includes` contains source fragments, excluded from standalone pages and the sitemap.
+- Google, Baidu and 51.LA statistics are configured in `_config.yml` and load only in production. Existing IDs are retained; account ownership must be verified in the respective dashboards.
+- Citation statistics are off (`google_scholar_stats_enabled: false`) because no citation counters are displayed. The crawler is manual-only. To enable counts later, add counter elements, configure the `GOOGLE_SCHOLAR_ID` repository secret, manually run the crawler, then enable this flag.
 
 # Acknowledges
 

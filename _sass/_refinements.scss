@@ -1,0 +1,20 @@
+/* Small spacing adjustments; keep the original theme and typography. */
+.page__content .section-icon {
+  color: $link-color;
+  font-size: 0.85em;
+  width: 1.35em;
+  margin-right: 0.2em;
+  text-align: center;
+}
+.page__content h1 { margin-top: 1.5em; }
+.paper-box .paper-box-text { line-height: 1.65; }
+.paper-box .paper-summary {
+  margin-top: 0.65em;
+  font-size: 0.95em;
+  color: $gray;
+}
+.paper-box .paper-box-text p:last-child { margin-bottom: 0; }
+@media (max-width: 767px) {
+  .paper-box .paper-box-image { margin-top: 0.75em; }
+  .paper-box .paper-box-image img { max-width: 100%; height: auto; }
+}
